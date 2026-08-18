@@ -1,0 +1,2 @@
+import Mark from './Mark.jsx';
+export default function Footer(){return <footer><div className="wrap footer-inner"><div><div className="footer-brand"><Mark />ApplyFlow</div><p>A calmer home for your job search.</p></div><div className="footer-links"><a href="#product">Product</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#">GitHub</a></div></div><div className="wrap copyright">© 2026 ApplyFlow. Built for focused job searches.</div></footer>}
